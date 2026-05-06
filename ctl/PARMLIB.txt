@@ -1,0 +1,32 @@
+* PENSIFORM control parameters - read by step initialization.
+* Section keys uppercase, values follow '='.  Comments begin with '*'.
+
+[PLAN]
+PLAN-ID            = MAIN
+PLAN-YEAR          = 2024
+NRA                = 65
+EARLY-RET-AGE      = 55
+ACCR-RATE          = 0.015
+CASH-BAL-PAY-CR    = 0.05
+
+[LIMITS]
+* §401(a)(17) compensation limit (annual)
+COMP-LIMIT-2024    = 345000
+* §415(b) dollar limit, annual
+DB-DOLLAR-LIMIT    = 279000
+
+[417E]
+* Stability period: PLAN | CALENDAR | MONTH
+STABILITY          = PLAN
+* Lookback months prior to stability period start (1..5)
+LOOKBACK-MONTHS    = 5
+APPLICABLE-MORT    = PRI2012U
+
+[PBGC]
+FLAT-RATE-2024     = 101.00
+VRP-RATE-2024      = 52.00
+VRP-CAP-PP-2024    = 686.00
+
+[QDRO]
+DEFAULT-METHOD     = S
+COLA-INDEX         = 0.025
